@@ -1,0 +1,1035 @@
+/* Estilos generales del proyecto */
+
+/* Estilos de todos los elementos (reset) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilos de la etiqueta html */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Estilos de la etiqueta body */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #F5F7FA;
+  color: #1F2937;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Estilos de la etiqueta main */
+main {
+  flex: 1;
+}
+
+/* Estilos de las etiquetas img y video */
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+/* Estilos de la etiqueta a */
+a {
+  color: #1E88E5;
+  text-decoration: none;
+}
+
+/* Estilos de la etiqueta a al pasar el mouse */
+a:hover {
+  text-decoration: underline;
+}
+
+/* Estilos de las etiquetas h1, h2 y h3 */
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  color: #0B1F3A;
+}
+
+/* Estilos de la etiqueta h1 */
+h1 {
+  font-size: 2.2rem;
+}
+
+/* Estilos de la etiqueta h2 */
+h2 {
+  font-size: 1.7rem;
+  margin-bottom: 1rem;
+}
+
+/* Estilos de la etiqueta h3 */
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: .4rem;
+}
+
+/* Estilos de la clase .contenedor */
+.contenedor {
+  width: 92%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* Estilos de la clase .seccion */
+.seccion {
+  padding: 3rem 0;
+}
+
+/* Estilos de la clase .seccion_blanca */
+.seccion_blanca {
+  background-color: #FFFFFF;
+}
+
+/* Estilos de la clase .seccion_titulo */
+.seccion_titulo {
+  text-align: center;
+}
+
+/* Estilos de la clase .seccion_subtitulo */
+.seccion_subtitulo {
+  text-align: center;
+  color: #6B7280;
+  margin: -.5rem auto 2rem;
+  max-width: 650px;
+}
+
+/* Estilos de la clase .encabezado */
+.encabezado {
+  background-color: #0B1F3A;
+  color: #FFFFFF;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Estilos de la clase .encabezado_barra */
+.encabezado_barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: .9rem 0;
+}
+
+/* Estilos de la clase .logo */
+.logo {
+  color: #FFFFFF;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+/* Estilos de la etiqueta span dentro de .logo */
+.logo span {
+  color: #00C2A8;
+}
+
+/* Estilos de la clase .logo al pasar el mouse */
+.logo:hover {
+  text-decoration: none;
+}
+
+/* Estilos de la clase .nav_lista */
+.nav_lista {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+}
+
+/* Estilos de la clase .nav_enlace */
+.nav_enlace {
+  display: block;
+  color: #CBD5E1;
+  padding: .45rem .8rem;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Estilos de la clase .nav_enlace al pasar el mouse y en la página actual */
+.nav_enlace:hover,
+.nav_enlace[aria-current="page"] {
+  background-color: #1E3A5F;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* Estilos de la clase .nav_enlace_carrito */
+.nav_enlace_carrito {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+}
+
+/* Estilos de la clase .nav_enlace_carrito al pasar el mouse */
+.nav_enlace_carrito:hover {
+  background-color: #E85A26;
+}
+
+/* Estilos de la clase .menu_check */
+.menu_check {
+  display: none;
+}
+
+/* Estilos de la clase .menu_boton */
+.menu_boton {
+  display: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: #FFFFFF;
+}
+
+/* Estilos de la clase .btn */
+.btn {
+  display: inline-block;
+  padding: .7rem 1.4rem;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color .2s, transform .2s;
+}
+
+/* Estilos de la clase .btn al pasar el mouse */
+.btn:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+/* Estilos de la clase .btn_primario */
+.btn_primario {
+  background-color: #1E88E5;
+  color: #FFFFFF;
+}
+
+/* Estilos de la clase .btn_primario al pasar el mouse */
+.btn_primario:hover {
+  background-color: #1565C0;
+}
+
+/* Estilos de la clase .btn_acento */
+.btn_acento {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+}
+
+/* Estilos de la clase .btn_acento al pasar el mouse */
+.btn_acento:hover {
+  background-color: #E85A26;
+}
+
+/* Estilos de la clase .btn_borde */
+.btn_borde {
+  background-color: transparent;
+  border-color: #1E88E5;
+  color: #1E88E5;
+}
+
+/* Estilos de la clase .btn_borde al pasar el mouse */
+.btn_borde:hover {
+  background-color: #E3F2FD;
+}
+
+/* Estilos de la clase .btn_claro */
+.btn_claro {
+  background-color: transparent;
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+}
+
+/* Estilos de la clase .btn_claro al pasar el mouse */
+.btn_claro:hover {
+  background-color: #FFFFFF22;
+}
+
+/* Estilos de la clase .btn_bloque */
+.btn_bloque {
+  display: block;
+  width: 100%;
+}
+
+/* Estilos de la clase .grupo_botones */
+.grupo_botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin-top: 1.5rem;
+}
+
+/* Estilos de la clase .hero */
+.hero {
+  background: linear-gradient(135deg, #0B1F3A 0%, #1E88E5 100%);
+  color: #FFFFFF;
+  padding: 4.5rem 0;
+}
+
+/* Estilos de la clase .hero_contenido */
+.hero_contenido {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Estilos de la etiqueta h1 dentro de .hero */
+.hero h1 {
+  color: #FFFFFF;
+  font-size: 2.6rem;
+}
+
+/* Estilos de la etiqueta p dentro de .hero */
+.hero p {
+  color: #DCE7F5;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+/* Estilos de la clase .hero_icono */
+.hero_icono {
+  font-size: 9rem;
+  text-align: center;
+  filter: drop-shadow(0 10px 20px #00000055);
+}
+
+/* Estilos de la clase .banner_pagina */
+.banner_pagina {
+  background-color: #0B1F3A;
+  color: #FFFFFF;
+  padding: 2.5rem 0;
+}
+
+/* Estilos de la etiqueta h1 dentro de .banner_pagina */
+.banner_pagina h1 {
+  color: #FFFFFF;
+}
+
+/* Estilos de la etiqueta p dentro de .banner_pagina */
+.banner_pagina p {
+  color: #CBD5E1;
+}
+
+/* Estilos de la clase .migas */
+.migas {
+  font-size: .9rem;
+  color: #94A3B8;
+  margin-bottom: .5rem;
+}
+
+/* Estilos de la etiqueta a dentro de .migas */
+.migas a {
+  color: #00C2A8;
+}
+
+/* Estilos de la clase .grilla */
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Estilos de la clase .categoria */
+.categoria {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  padding: 1.8rem 1rem;
+  text-align: center;
+  color: #1F2937;
+  border-top: 4px solid #00C2A8;
+}
+
+/* Estilos de la clase .categoria al pasar el mouse */
+.categoria:hover {
+  text-decoration: none;
+  transform: translateY(-4px);
+  transition: transform .2s;
+}
+
+/* Estilos de la clase .categoria_icono */
+.categoria_icono {
+  font-size: 2.8rem;
+}
+
+/* Estilos de la clase .producto */
+.producto {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Estilos de la clase .producto_imagen */
+.producto_imagen {
+  background-color: #E3F2FD;
+  font-size: 4.5rem;
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+/* Estilos de la clase .producto_cuerpo */
+.producto_cuerpo {
+  padding: 1rem 1.2rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  flex: 1;
+}
+
+/* Estilos de la clase .producto_categoria */
+.producto_categoria {
+  font-size: .8rem;
+  color: #6B7280;
+  text-transform: uppercase;
+}
+
+/* Estilos de la clase .producto_precio */
+.producto_precio {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0B1F3A;
+}
+
+/* Estilos de la etiqueta del dentro de .producto_precio */
+.producto_precio del {
+  font-size: .95rem;
+  color: #6B7280;
+  font-weight: 400;
+  margin-right: .4rem;
+}
+
+/* Estilos de la clase .btn dentro de .producto */
+.producto .btn {
+  margin-top: auto;
+}
+
+/* Estilos de la clase .etiqueta */
+.etiqueta {
+  position: absolute;
+  top: .8rem;
+  left: .8rem;
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  font-size: .8rem;
+  font-weight: 700;
+  padding: .2rem .6rem;
+  border-radius: 20px;
+}
+
+/* Estilos de la clase .etiqueta_nuevo */
+.etiqueta_nuevo {
+  background-color: #00C2A8;
+}
+
+/* Estilos de la clase .video */
+.video {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Estilos de la etiqueta video dentro de .video */
+.video video {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  background-color: #000000;
+}
+
+/* Estilos de la etiqueta figcaption dentro de .video */
+.video figcaption {
+  font-size: .9rem;
+  color: #6B7280;
+  margin-top: .5rem;
+}
+
+/* Estilos de la clase .lista_check */
+.lista_check {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+/* Estilos de la etiqueta li dentro de .lista_check */
+.lista_check li {
+  padding-left: 1.8rem;
+  position: relative;
+  margin-bottom: .5rem;
+}
+
+/* Estilos del ícono antes de cada li dentro de .lista_check */
+.lista_check li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #00C2A8;
+  font-weight: 700;
+}
+
+/* Estilos de la clase .beneficios */
+.beneficios {
+  background-color: #0B1F3A;
+  color: #FFFFFF;
+}
+
+/* Estilos de las etiquetas h2 y h3 dentro de .beneficios */
+.beneficios h2,
+.beneficios h3 {
+  color: #FFFFFF;
+}
+
+/* Estilos de la clase .beneficio */
+.beneficio {
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Estilos de la clase .beneficio_icono */
+.beneficio_icono {
+  font-size: 2.4rem;
+}
+
+/* Estilos de la etiqueta p dentro de .beneficio */
+.beneficio p {
+  color: #CBD5E1;
+}
+
+/* Estilos de la clase .catalogo */
+.catalogo {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Estilos de la clase .filtros */
+.filtros {
+  background-color: #FFFFFF;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  position: sticky;
+  top: 90px;
+}
+
+/* Estilos de la etiqueta fieldset dentro de .filtros */
+.filtros fieldset {
+  border: none;
+  margin-bottom: 1.2rem;
+}
+
+/* Estilos de la etiqueta legend dentro de .filtros */
+.filtros legend {
+  font-weight: 700;
+  color: #0B1F3A;
+  margin-bottom: .4rem;
+}
+
+/* Estilos de la etiqueta label dentro de .filtros */
+.filtros label {
+  display: block;
+  font-size: .95rem;
+  margin-bottom: .2rem;
+  cursor: pointer;
+}
+
+/* Estilos de la clase .detalle */
+.detalle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* Estilos de la clase .detalle_imagen */
+.detalle_imagen {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  font-size: 11rem;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+/* Estilos de la clase .detalle_precio */
+.detalle_precio {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0B1F3A;
+  margin: .8rem 0;
+}
+
+/* Estilos de la clase .detalle_stock */
+.detalle_stock {
+  color: #2E7D32;
+  font-weight: 600;
+}
+
+/* Estilos de la etiqueta form dentro de .detalle */
+.detalle form {
+  display: flex;
+  gap: 1rem;
+  align-items: end;
+  flex-wrap: wrap;
+  margin-top: 1.2rem;
+}
+
+/* Estilos de la clase .campo dentro del form de .detalle */
+.detalle form .campo {
+  margin-bottom: 0;
+  width: 110px;
+}
+
+/* Estilos de la clase .tabla */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+}
+
+/* Estilos de la etiqueta caption dentro de .tabla */
+.tabla caption {
+  text-align: left;
+  font-weight: 700;
+  padding: .6rem 0;
+  color: #0B1F3A;
+}
+
+/* Estilos de las etiquetas th y td dentro de .tabla */
+.tabla th,
+.tabla td {
+  padding: .85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+/* Estilos de la etiqueta th dentro del thead de .tabla */
+.tabla thead th {
+  background-color: #0B1F3A;
+  color: #FFFFFF;
+}
+
+/* Estilos de las filas pares (tr) del tbody de .tabla */
+.tabla tbody tr:nth-child(even) {
+  background-color: #F9FAFB;
+}
+
+/* Estilos de la etiqueta td dentro del tfoot de .tabla */
+.tabla tfoot td {
+  font-weight: 700;
+  background-color: #E3F2FD;
+}
+
+/* Estilos de la clase .tabla_scroll */
+.tabla_scroll {
+  overflow-x: auto;
+}
+
+/* Estilos de la clase .carrito */
+.carrito {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Estilos de la clase .resumen */
+.resumen {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  padding: 1.5rem;
+}
+
+/* Estilos de la etiqueta dl dentro de .resumen */
+.resumen dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .5rem;
+  margin: 1rem 0;
+}
+
+/* Estilos de la etiqueta dt dentro de .resumen */
+.resumen dt {
+  color: #6B7280;
+}
+
+/* Estilos de la etiqueta dd dentro de .resumen */
+.resumen dd {
+  text-align: right;
+  font-weight: 600;
+}
+
+/* Estilos de la clase .total dentro de .resumen */
+.resumen .total {
+  font-size: 1.25rem;
+  color: #0B1F3A;
+  border-top: 1px solid #E5E7EB;
+  padding-top: .5rem;
+}
+
+/* Estilos de la clase .btn dentro de .resumen */
+.resumen .btn {
+  margin-top: .6rem;
+}
+
+/* Estilos de la clase .formulario */
+.formulario {
+  background-color: #FFFFFF;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+}
+
+/* Estilos de la clase .formulario_angosto */
+.formulario_angosto {
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+/* Estilos de la etiqueta fieldset dentro de .formulario */
+.formulario fieldset {
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Estilos de la etiqueta legend dentro de .formulario */
+.formulario legend {
+  padding: 0 .5rem;
+  font-weight: 700;
+  color: #0B1F3A;
+}
+
+/* Estilos de la clase .fila */
+.fila {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Estilos de la clase .campo */
+.campo {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estilos de la etiqueta label dentro de .campo */
+.campo label {
+  font-weight: 600;
+  margin-bottom: .3rem;
+  font-size: .95rem;
+}
+
+/* Estilos de los campos de texto, listas y áreas de texto */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="search"],
+select,
+textarea {
+  width: 100%;
+  padding: .7rem .9rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #FFFFFF;
+  color: #1F2937;
+}
+
+/* Estilos de la etiqueta textarea */
+textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Estilos de los campos al seleccionarlos */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1E88E5;
+  box-shadow: 0 0 0 3px #1E88E533;
+}
+
+/* Estilos de los campos con datos incorrectos */
+input:not(:placeholder-shown):invalid {
+  border-color: #E53935;
+}
+
+/* Estilos de los campos con datos correctos */
+input:not(:placeholder-shown):valid {
+  border-color: #2E7D32;
+}
+
+/* Estilos de la clase .opcion */
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .5rem;
+  cursor: pointer;
+}
+
+/* Estilos de la clase .ayuda */
+.ayuda {
+  font-size: .85rem;
+  color: #6B7280;
+}
+
+/* Estilos de la clase .texto_centro */
+.texto_centro {
+  text-align: center;
+}
+
+/* Estilos de la clase .contacto */
+.contacto {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Estilos de la clase .contacto_info */
+.contacto_info {
+  background-color: #0B1F3A;
+  color: #FFFFFF;
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+/* Estilos de la etiqueta h2 dentro de .contacto_info */
+.contacto_info h2 {
+  color: #FFFFFF;
+}
+
+/* Estilos de la etiqueta address dentro de .contacto_info */
+.contacto_info address {
+  font-style: normal;
+  line-height: 2;
+}
+
+/* Estilos de la etiqueta a dentro de .contacto_info */
+.contacto_info a {
+  color: #00C2A8;
+}
+
+/* Estilos de la clase .tarjeta */
+.tarjeta {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  padding: 1.6rem;
+}
+
+/* Estilos de la clase .tarjeta_borde */
+.tarjeta_borde {
+  border-left: 5px solid #FF6B35;
+}
+
+/* Estilos de la clase .miembro */
+.miembro {
+  text-align: center;
+}
+
+/* Estilos de la clase .miembro_avatar */
+.miembro_avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #E3F2FD;
+  font-size: 2.8rem;
+  display: grid;
+  place-items: center;
+  margin: 0 auto .8rem;
+}
+
+/* Estilos de la etiqueta p dentro de .miembro */
+.miembro p {
+  color: #6B7280;
+  font-size: .9rem;
+}
+
+/* Estilos de la clase .contador */
+.contador {
+  background-color: #FF6B35;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 1rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Estilos de la clase .mensaje */
+.mensaje {
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #FFFFFF;
+  padding: 2.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  border-top: 6px solid #2E7D32;
+}
+
+/* Estilos de la clase .mensaje_icono */
+.mensaje_icono {
+  font-size: 4rem;
+}
+
+/* Estilos de la clase .grupo_botones dentro de .mensaje */
+.mensaje .grupo_botones {
+  justify-content: center;
+}
+
+/* Estilos de la etiqueta details */
+details {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px #0B1F3A1A;
+  padding: 1rem 1.2rem;
+  margin-bottom: .8rem;
+}
+
+/* Estilos de la etiqueta summary */
+summary {
+  font-weight: 700;
+  cursor: pointer;
+  color: #0B1F3A;
+}
+
+/* Estilos de la etiqueta p dentro de details */
+details p {
+  margin-top: .6rem;
+  color: #6B7280;
+}
+
+/* Estilos de la clase .pie */
+.pie {
+  background-color: #0B1F3A;
+  color: #CBD5E1;
+  padding: 2.5rem 0 1rem;
+  margin-top: 3rem;
+}
+
+/* Estilos de la clase .pie_grilla */
+.pie_grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+/* Estilos de la etiqueta h3 dentro de .pie */
+.pie h3 {
+  color: #FFFFFF;
+}
+
+/* Estilos de la etiqueta address dentro de .pie */
+.pie address {
+  font-style: normal;
+}
+
+/* Estilos de la etiqueta ul dentro de .pie */
+.pie ul {
+  list-style: none;
+}
+
+/* Estilos de la etiqueta a dentro de .pie */
+.pie a {
+  color: #CBD5E1;
+}
+
+/* Estilos de la etiqueta a dentro de .pie al pasar el mouse */
+.pie a:hover {
+  color: #00C2A8;
+}
+
+/* Estilos de la clase .pie_copy */
+.pie_copy {
+  text-align: center;
+  border-top: 1px solid #1E3A5F;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: .85rem;
+}
+
+/* Estilos para pantallas de máximo 900px */
+@media (max-width: 900px) {
+  /* Estilos de las clases .hero_contenido, .video, .detalle, .carrito, .catalogo y .contacto */
+  .hero_contenido,
+  .video,
+  .detalle,
+  .carrito,
+  .catalogo,
+  .contacto {
+    grid-template-columns: 1fr;
+  }
+
+  /* Estilos de la clase .hero_icono */
+  .hero_icono {
+    font-size: 6rem;
+  }
+
+  /* Estilos de la clase .filtros */
+  .filtros {
+    position: static;
+  }
+}
+
+/* Estilos para pantallas de máximo 768px */
+@media (max-width: 768px) {
+  /* Estilos de la clase .menu_boton */
+  .menu_boton {
+    display: block;
+  }
+
+  /* Estilos de la clase .nav */
+  .nav {
+    display: none;
+    width: 100%;
+  }
+
+  /* Estilos del menú cuando se abre */
+  .menu_check:checked ~ .nav {
+    display: block;
+  }
+
+  /* Estilos de la clase .nav_lista */
+  .nav_lista {
+    flex-direction: column;
+  }
+
+  /* Estilos de la clase .fila */
+  .fila {
+    grid-template-columns: 1fr;
+  }
+
+  /* Estilos de los títulos h1 */
+  h1,
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
