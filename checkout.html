@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!-- Página para finalizar la compra -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de datos de envío y pago.">
+  <title>Finalizar compra | NovaTech Store</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado_barra">
+      <a href="index.html" class="logo">Nova<span>Tech</span></a>
+
+      <!-- Menú para celular -->
+      <input type="checkbox" id="menu" class="menu_check">
+      <label for="menu" class="menu_boton" aria-label="Abrir menú">☰</label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav_lista">
+          <li><a class="nav_enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav_enlace" href="productos.html">Productos</a></li>
+          <li><a class="nav_enlace" href="ofertas.html">Ofertas</a></li>
+          <li><a class="nav_enlace" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav_enlace" href="contacto.html">Contacto</a></li>
+          <li><a class="nav_enlace" href="login.html">Ingresar</a></li>
+          <li><a class="nav_enlace nav_enlace_carrito" href="carrito.html">🛒 Carrito (2)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner_pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / <a href="carrito.html">Carrito</a> / Pago</p>
+        <h1>Finalizar compra</h1>
+        <p>Completa tus datos para recibir tu pedido.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor carrito">
+        <form action="confirmacion.html" method="get" class="formulario">
+
+          <fieldset>
+            <legend>1. Datos personales</legend>
+            <div class="fila">
+              <div class="campo">
+                <label for="nombre">Nombres</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Laura" required>
+              </div>
+              <div class="campo">
+                <label for="apellido">Apellidos</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Gómez" required>
+              </div>
+            </div>
+            <div class="fila">
+              <div class="campo">
+                <label for="documento">Número de documento</label>
+                <input type="text" id="documento" name="documento" inputmode="numeric" pattern="[0-9]{6,10}" placeholder="1061234567" required>
+                <span class="ayuda">Solo números, entre 6 y 10 dígitos.</span>
+              </div>
+              <div class="campo">
+                <label for="telefono">Celular</label>
+                <input type="tel" id="telefono" name="telefono" pattern="3[0-9]{9}" placeholder="3001234567" required>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="laura@correo.com" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Dirección de envío</legend>
+            <div class="fila">
+              <div class="campo">
+                <label for="departamento">Departamento</label>
+                <select id="departamento" name="departamento" required>
+                  <option value="">Selecciona…</option>
+                  <option>Cauca</option>
+                  <option>Valle del Cauca</option>
+                  <option>Nariño</option>
+                  <option>Huila</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="ciudad">Ciudad</label>
+                <input type="text" id="ciudad" name="ciudad" placeholder="Popayán" required>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="direccion">Dirección</label>
+              <input type="text" id="direccion" name="direccion" placeholder="Calle 5 # 10-20" required>
+            </div>
+            <div class="campo">
+              <label for="fecha">Fecha preferida de entrega</label>
+              <input type="date" id="fecha" name="fecha">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Método de pago</legend>
+            <label class="opcion"><input type="radio" name="pago" value="tarjeta" required> 💳 Tarjeta crédito / débito</label>
+            <label class="opcion"><input type="radio" name="pago" value="pse"> 🏦 PSE</label>
+            <label class="opcion"><input type="radio" name="pago" value="contraentrega"> 💵 Pago contra entrega</label>
+          </fieldset>
+
+          <label class="opcion"><input type="checkbox" name="terminos" required> Acepto los términos y la política de tratamiento de datos.</label>
+
+          <div class="grupo_botones">
+            <a href="carrito.html" class="btn btn_borde">← Volver al carrito</a>
+            <button type="submit" class="btn btn_acento">Confirmar pedido</button>
+          </div>
+        </form>
+
+        <aside class="resumen" aria-label="Resumen del pedido">
+          <h2>Tu pedido</h2>
+          <dl>
+            <dt>Portátil UltraBook 14" × 1</dt><dd>$3.299.000</dd>
+            <dt>Audífonos Pro × 1</dt><dd>$459.000</dd>
+            <dt>Envío</dt><dd>Gratis</dd>
+            <dt class="total">Total</dt><dd class="total">$3.758.000</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie_grilla">
+      <section>
+        <h3>NovaTech Store</h3>
+        <p>Tecnología original con garantía y envíos a toda Colombia.</p>
+      </section>
+      <nav aria-label="Enlaces del pie">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="productos.html">Catálogo</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="carrito.html">Mi carrito</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Enlaces de la empresa">
+        <h3>Empresa</h3>
+        <ul>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="registro.html">Crear cuenta</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+576021234567">(602) 123 4567</a><br>
+        ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+      </address>
+    </div>
+    <p class="pie_copy">&copy; 2026 NovaTech Store · Proyecto académico SENA · HTML5 y CSS3 puro</p>
+  </footer>
+
+</body>
+</html>
